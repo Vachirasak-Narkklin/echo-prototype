@@ -1,0 +1,6 @@
+sessions/
+.venv/
+__pycache__/
+*.wav
+.DS_Store
+*.pyc
