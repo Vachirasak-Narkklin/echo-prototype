@@ -113,3 +113,13 @@ python -m echo_cli chat --mock
 - **Detachment ข้ามวัน** — ปัจจุบันนับได้ภายใน session เดียว
 - **ชุดทดสอบความปลอดภัย** เพื่อวัดผล guardrail เป็นตัวเลข
 - อินเทอร์เฟซเว็บ / มือถือ
+
+## เครดิต
+
+- [F5-TTS](https://github.com/SWivid/F5-TTS) — Chen et al., *F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching* (2024)
+- [F5-TTS-THAI](https://huggingface.co/VIZINTZOR/F5-TTS-THAI) โดย VIZINTZOR — โมเดลภาษาไทย (CC-BY-4.0), แพ็กเกจ [f5-tts-th](https://github.com/VYNCX/F5-TTS-THAI)
+- [Whisper large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) โดย OpenAI (MIT)
+- [Vocos](https://huggingface.co/charactr/vocos-mel-24khz) โดย Charactr — vocoder
+- [PyThaiNLP](https://github.com/PyThaiNLP/pythainlp)
+
+โค้ดของโปรเจกต์นี้ใช้สัญญาอนุญาต MIT (ดู `LICENSE`) — โมเดลที่ดาวน์โหลดมาใช้เป็นไปตามสัญญาอนุญาตของแต่ละโมเดล
